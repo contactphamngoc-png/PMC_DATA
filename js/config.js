@@ -5,7 +5,7 @@
 window.OKLOGIN_CONFIG = {
   music: {
     enabled: true,       // Hiện nút nhạc; false = tắt toàn bộ trình phát.
-    autoplay: false,     // Tự phát khi vào trang (trình duyệt có thể chặn).
+    autoplay: true,      // Tự phát khi vào trang (trình duyệt có thể chặn).
     loop: false,         // true = phát lặp lại khi hết bài.
     volume: 0.5,         // 0–1; 0.5 = 50%.
     visualizer: true     // Hiện và chạy sóng nhạc.
