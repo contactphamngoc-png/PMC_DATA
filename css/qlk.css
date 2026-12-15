@@ -1,0 +1,2 @@
+/* Chỉ một cửa vào: không cho người lạ tự đăng ký. Tài khoản do người quản lý tạo (lần đầu: Ngọc tạo ngay trên trang này). */
+.account-switch, .mobile-mode-switch { display: none !important; }
